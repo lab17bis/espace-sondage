@@ -6,7 +6,7 @@ Un **espace** est un document Grist complet — tables, formules, pages, widgets
 
 ## À quoi ça sert
 
-- **Concevoir un questionnaire au DSFR** sans code : étapes, questions conditionnelles, choix uniques ou multiples, **notes sur une échelle réglable** (de 1 à 5, de 0 à 10…), commentaire libre.
+- **Concevoir un questionnaire au DSFR** sans code : étapes, questions conditionnelles, choix uniques ou multiples, **notes sur une échelle réglable** (de 1 à 5, de 0 à 10…), commentaire libre, et en option : classement par ordre, tableau de choix, choix « Autre », bornes de choix, réponse par défaut, ordre aléatoire, lien, heure, date et heure, image, son, vidéo ou PDF dans la page.
 - **Le diffuser** par un lien public : les personnes répondent sans compte Grist.
 - **Savoir qui a répondu** : la table `Destinataires` liste les personnes invitées et indique, pour chacune, si elle a répondu et s'il faut la relancer. Le lien se fait par l'adresse électronique, si la personne l'a donnée.
 - **Lire les résultats** : nombre de réponses, taux de réponse, satisfaction moyenne, répartition des notes, résultats par service, derniers commentaires. Les indicateurs se mettent à jour à chaque réponse.
@@ -53,7 +53,7 @@ Les fichiers de ce dépôt ne contiennent aucune donnée réelle. L'exemple est 
 
 ## Widgets utilisés
 
-- [grist-questionnaire](https://github.com/lab17bis/grist-questionnaire) : questionnaires au DSFR avec logique conditionnelle et notes sur une échelle.
+- [grist-questionnaire](https://github.com/lab17bis/grist-questionnaire) : questionnaires au DSFR avec logique conditionnelle, notes sur une échelle, classement, tableau de choix, médias et options de réponse.
 - [grist-graphique](https://github.com/lab17bis/grist-graphique) : tableaux de bord et indicateurs à seuils au DSFR.
 
 ## Autres espaces
