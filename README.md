@@ -15,8 +15,8 @@ Un **espace** est un document Grist complet — tables, formules, pages, widgets
 
 | Page | Outil | Contenu |
 | --- | --- | --- |
-| **Concevoir le questionnaire** | [grist-questionnaire](https://github.com/lab17bis/grist-questionnaire) | Questions, étapes, conditions, textes, aperçu et publication. |
-| **Indicateurs** | [grist-graphique](https://github.com/lab17bis/grist-graphique) | Résultats de l'enquête. Page *Régler les indicateurs* pour les modifier. |
+| **Éditeur du questionnaire** | [grist-questionnaire](https://github.com/lab17bis/grist-questionnaire) | Questions, étapes, conditions, textes, aperçu et publication. |
+| **Indicateurs** | [grist-graphique](https://github.com/lab17bis/grist-graphique) | Résultats de l'enquête. Page *Éditeur des indicateurs* pour les modifier. |
 | **Réponses** | tables Grist | Toutes les réponses. Table `Reponses`. |
 | **Qui a répondu** | tables Grist | Personnes invitées, réponse reçue ou non, relances. Table `Destinataires`. |
 
@@ -35,11 +35,11 @@ Les widgets sont chargés depuis leur **adresse stable** (`…/v1/`) : une évol
 
 ## Le régler
 
-- **Questions** : page *Concevoir le questionnaire*. Une nouvelle question crée sa colonne dans `Reponses`.
+- **Questions** : page *Éditeur du questionnaire*. Une nouvelle question crée sa colonne dans `Reponses`.
 - **Échelle de notes** : type de question *Note sur une échelle*, avec la note la plus basse, la plus haute et leur sens.
 - **Publication** : onglet *Publication* du questionnaire, qui guide la publication du formulaire Grist et donne le lien à diffuser.
 - **Anonymat** : si l'enquête doit être anonyme, supprimez la question sur l'adresse électronique ; la table `Destinataires` ne servira alors qu'à suivre les invitations.
-- **Indicateurs** : page *Régler les indicateurs*. Pensez à les adapter quand vous changez les questions.
+- **Indicateurs** : page *Éditeur des indicateurs*. Pensez à les adapter quand vous changez les questions.
 
 Les réglages sont enregistrés dans le document. Ils partagent les mêmes réglages d'en-tête et de pied de page.
 
