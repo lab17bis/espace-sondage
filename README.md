@@ -43,6 +43,10 @@ Les widgets sont chargés depuis leur **adresse stable** (`…/v1/`) : une évol
 
 Les réglages sont enregistrés dans le document. Ils partagent les mêmes réglages d'en-tête et de pied de page.
 
+## Statistiques de visite
+
+Chaque widget a un onglet *Statistiques* : les visites des pages du document (pages publiques et vues dans Grist) par jour, par heure et par page. Une mise en route d'un clic par document, puis un lien à coller ; rien qui identifie une personne. Le détail est dans le README de chaque widget.
+
 ## Données et droits d'accès
 
 Le lien public du questionnaire permet seulement **d'ajouter** une réponse : il ne donne accès ni aux réponses, ni aux autres tables. Les réponses et la liste des destinataires ne sont visibles que des personnes invitées dans le document.
